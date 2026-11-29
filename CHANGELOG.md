@@ -5,3 +5,4 @@
 - 2026-11-20: Improve dashboard UI responsiveness
 - 2026-11-20: Improve dashboard UI responsiveness
 - 2026-11-22: Update API response handlers
+- 2026-11-29: Refactor medical records layout
