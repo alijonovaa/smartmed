@@ -15,3 +15,4 @@
 - 2026-12-22: Improve dashboard UI responsiveness
 - 2026-12-24: Improve dashboard UI responsiveness
 - 2026-12-24: Fix form input sanitization
+- 2026-12-26: Update API response handlers
