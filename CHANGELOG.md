@@ -18,3 +18,4 @@
 - 2026-12-26: Update API response handlers
 - 2026-12-26: Update patient appointment validation
 - 2026-12-30: Improve dashboard UI responsiveness
+- 2026-12-30: Fix form input sanitization
