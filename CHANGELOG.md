@@ -19,3 +19,4 @@
 - 2026-12-26: Update patient appointment validation
 - 2026-12-30: Improve dashboard UI responsiveness
 - 2026-12-30: Fix form input sanitization
+- 2026-12-31: Refactor medical records layout
